@@ -61,6 +61,10 @@ include::partial$release-notes/rn-last-version-message.adoc[]
 
 == RPA Bot
 
+* xref:release-notes/rpa-bot-1.7.28-release-notes.adoc[RPA Bot 1.7.28 Release Notes]
+* xref:release-notes/rpa-bot-1.7.27-release-notes.adoc[RPA Bot 1.7.27 Release Notes (Internal)]
+* xref:release-notes/rpa-bot-1.7.26-release-notes.adoc[RPA Bot 1.7.26 Release Notes (Internal)]
+* xref:release-notes/rpa-bot-1.7.25-release-notes.adoc[RPA Bot 1.7.25 Release Notes (Internal)]
 * xref:release-notes/rpa-bot-1.7.24-release-notes.adoc[RPA Bot 1.7.24 Release Notes]
 * xref:release-notes/rpa-bot-1.7.23-release-notes.adoc[RPA Bot 1.7.23 Release Notes]
 * xref:release-notes/rpa-bot-1.7.22-release-notes.adoc[RPA Bot 1.7.22 Release Notes]
